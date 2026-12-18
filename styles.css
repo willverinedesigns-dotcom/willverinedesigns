@@ -75,3 +75,26 @@ body.font-modern h1,body.font-modern h2,body.font-modern h3{font-family:Poppins,
 .bg-moving.v3{background:linear-gradient(120deg,#0D1B2E,#123B2A,#1E3A60,#0D1B2E);background-size:300% 300%;animation:heroShift 14s ease infinite}
 .bg-interactive.v2{background:#12263F}
 .bg-interactive.v3{background:#1A1430}
+
+/* Services pictures: different shapes + animations (flexibility showcase) */
+.font-professional .photos img,.font-professional .logos img{transition:transform .6s ease,filter .6s ease,border-radius .6s ease}
+.font-professional .photos img:nth-child(6n+1){border-radius:50% 50% 12px 12px/40% 40% 12px 12px}
+.font-professional .photos img:nth-child(6n+1):hover{transform:translateY(-10px) scale(1.03)}
+.font-professional .photos img:nth-child(6n+2){clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.font-professional .photos img:nth-child(6n+2):hover{transform:rotate(2deg) scale(1.05)}
+.font-professional .photos img:nth-child(6n+3){border-radius:60px 8px 60px 8px}
+.font-professional .photos img:nth-child(6n+3):hover{transform:scale(1.06)}
+.font-professional .photos img:nth-child(6n+4){border-radius:50%;aspect-ratio:1;object-fit:cover}
+.font-professional .photos img:nth-child(6n+4):hover{transform:rotate(-3deg) scale(1.05)}
+.font-professional .photos img:nth-child(6n+5){clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.font-professional .photos img:nth-child(6n+5):hover{transform:scale(1.08)}
+.font-professional .photos img:nth-child(6n+6){border-radius:24px;filter:grayscale(70%)}
+.font-professional .photos img:nth-child(6n+6):hover{filter:grayscale(0);transform:translateY(-8px)}
+.font-professional .logos figure:nth-child(1) img{border-radius:50%}
+.font-professional .logos figure:nth-child(2) img{border-radius:8px 48px 8px 48px}
+.font-professional .logos figure:nth-child(3) img{clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.font-professional .logos figure:nth-child(4) img{border-radius:48px 48px 8px 8px}
+.font-professional .logos img:hover{transform:translateY(-8px) rotate(-1deg) scale(1.04)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.font-professional .photos img:nth-child(3n+1){animation:floaty 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.font-professional .photos img{animation:none;transition:none}}
