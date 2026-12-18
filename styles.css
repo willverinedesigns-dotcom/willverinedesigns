@@ -50,3 +50,28 @@ section.alt{background:linear-gradient(180deg,var(--cream),var(--light));border-
 .bg-solid-light{background:var(--cream);color:var(--navy)}
 .bg-solid-dark{background:var(--navy);color:var(--cream)}
 .bg-solid-dark a{color:var(--gold)}
+
+/* Mobile picture protection: never crop, stack vertically */
+.photos{grid-template-columns:1fr}
+.photos img{height:auto;object-fit:contain;background:#fff}
+.logos img{height:auto;min-height:160px;object-fit:contain}
+@media(min-width:900px){.photos{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}}
+/* Readable text on soft backgrounds */
+.bg-solid-light,.card,footer{color:#0A1524;font-weight:600}
+.bg-solid-light h1,.bg-solid-light h2,.bg-solid-light h3,.card h3{color:#081120;font-weight:800}
+.bg-solid-light a,.card a{color:#8A6D14;font-weight:800}
+/* Closing button readable */
+.closing .btn{background:var(--gold);color:#0D1B2E;border:2px solid #fff;font-weight:900;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+/* Different font per page */
+body.font-creative{font-family:"Playfair Display",Georgia,serif}
+body.font-creative h1,body.font-creative h2,body.font-creative h3{font-family:"Playfair Display",Georgia,serif}
+body.font-professional{font-family:Inter,system-ui,sans-serif}
+body.font-typewriter{font-family:"Special Elite","Courier New",monospace}
+body.font-typewriter h1,body.font-typewriter h2,body.font-typewriter h3{font-family:"Special Elite","Courier New",monospace}
+body.font-modern{font-family:Poppins,system-ui,sans-serif}
+body.font-modern h1,body.font-modern h2,body.font-modern h3{font-family:Poppins,system-ui,sans-serif}
+/* Background variety per section */
+.bg-moving.v2{background:linear-gradient(120deg,#1E3A60,#0D1B2E,#8A6D14,#1E3A60);background-size:300% 300%;animation:heroShift 20s ease infinite}
+.bg-moving.v3{background:linear-gradient(120deg,#0D1B2E,#123B2A,#1E3A60,#0D1B2E);background-size:300% 300%;animation:heroShift 14s ease infinite}
+.bg-interactive.v2{background:#12263F}
+.bg-interactive.v3{background:#1A1430}
