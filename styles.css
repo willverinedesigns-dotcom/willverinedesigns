@@ -41,3 +41,12 @@ section.alt{background:linear-gradient(180deg,var(--cream),var(--light));border-
 .promo-note{position:relative;overflow:hidden}
 .promo-note::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(198,158,44,.35),transparent 45%);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.hero,.closing{animation:none}}
+
+/* Alternating section backgrounds */
+.bg-moving{position:relative;overflow:hidden;background:linear-gradient(120deg,#0D1B2E,#1E3A60,#C69E2C33,#0D1B2E);background-size:300% 300%;animation:heroShift 16s ease infinite;color:var(--cream)}
+.bg-moving a{color:var(--gold)}
+.bg-interactive{position:relative;overflow:hidden;background:var(--navy);color:var(--cream)}
+.bg-interactive>*{position:relative;z-index:2}
+.bg-solid-light{background:var(--cream);color:var(--navy)}
+.bg-solid-dark{background:var(--navy);color:var(--cream)}
+.bg-solid-dark a{color:var(--gold)}

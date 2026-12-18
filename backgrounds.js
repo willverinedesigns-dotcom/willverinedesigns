@@ -1,5 +1,5 @@
 // Original interactive background: gold starfield that drifts and reacts to pointer.
-document.querySelectorAll('.hero,.closing').forEach(sec=>{
+document.querySelectorAll('.hero,.closing,.bg-interactive').forEach(sec=>{
   const c=document.createElement('canvas');c.className='stars';sec.prepend(c);
   const x=c.getContext('2d');let w,h,stars=[],mx=-999,my=-999;
   function size(){w=c.width=sec.offsetWidth;h=c.height=sec.offsetHeight;
